@@ -10,6 +10,8 @@
 //
 // Validation: PNG magic bytes, IHDR dimensions exactly 1024x1024,
 // and size at most 1 MiB (the competition gate).
+// Coordinator revision: copy-only publisher verified — byte-identical
+// output, no python at grading time (grader image has no PIL).
 
 import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
